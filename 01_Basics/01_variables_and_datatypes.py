@@ -4,10 +4,8 @@
 # ==========================================================
 
 
-# ==========================================================
-# A simple statement calling a built-in function
-# ==========================================================
 
+# A simple statement calling a built-in function
 print("Sushant Raj")
 
 
@@ -72,7 +70,7 @@ print(weight_kg)
 # ==========================================================
 
 """
-Python Built-in Datatypes
+#!Python Built-in Datatypes
 
 int     -> Integer
 float   -> Decimal Number
@@ -118,25 +116,4 @@ print(type(name))
 
 Output:
 <class 'str'>
-"""
-
-
-#! Important Note
-
-"""
-input()
-
-Always returns data as a STRING.
-
-Therefore,
-
-age = input("Age: ")
-
-will NOT store an integer.
-
-To perform calculations, convert it first.
-
-Example:
-
-age = int(input("Age: "))
 """
